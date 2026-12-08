@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ednars Datalab - Create Account</title>
+<link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="chieta.png" class="logo" alt="CHIETA Logo">
+    <h2>Create Account</h2>
+    <p class="subtitle">Ednars Datalab | Powered by CHIETA</p>
+
+    <div class="notice">
+         You must answer <b>all 3 security questions</b> to create your account. You will need them if you forget your password.
+    </div>
+
+    <label>Full Name</label>
+    <input type="text" id="regName" placeholder="Enter your full name">
+
+    <label>Email Address</label>
+    <input type="email" id="regEmail" placeholder="Enter your email">
+
+    <label>Create Password</label>
+    <input type="password" id="regPassword" placeholder="Create a strong password">
+
+    <label>Confirm Password</label>
+    <input type="password" id="regConfirm" placeholder="Type password again">
+
+    <h3 class="section-title">Security Questions</h3>
+
+    <label>Security Question 1</label>
+    <select id="q1">
+        <option value="">-- Choose Question 1 --</option>
+        <option>What is your mother's maiden name?</option>
+        <option>What is the name of your first school?</option>
+        <option>What city were you born in?</option>
+    </select>
+    <input type="text" id="a1" placeholder="Your answer 1" class="answer-input">
+
+    <label>Security Question 2</label>
+    <select id="q2">
+        <option value="">-- Choose Question 2 --</option>
+        <option>What is your favourite food?</option>
+        <option>What is your pet's name?</option>
+        <option>What is your favourite colour?</option>
+    </select>
+    <input type="text" id="a2" placeholder="Your answer 2" class="answer-input">
+
+    <label>Security Question 3</label>
+    <select id="q3">
+        <option value="">-- Choose Question 3 --</option>
+        <option>What is your ID number last 4 digits?</option>
+        <option>What is your high school name?</option>
+        <option>What is your best friend's name?</option>
+    </select>
+    <input type="text" id="a3" placeholder="Your answer 3" class="answer-input">
+
+    <button class="btn-green" onclick="createAccount()">CREATE ACCOUNT</button>
+
+    <!-- LINKED BACK TO LOGIN -->
+    <button class="btn-outline" onclick="window.location.href='login.html'">Already have an account? Login</button>
+
+    <p id="message"></p>
+    <p class="link"><a href="index.html">Back to Home</a></p>
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>
